@@ -1,7 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
-import { type NextPage } from 'next';
+
 
 // Dummy data for media articles
 const articles = [
@@ -30,7 +30,6 @@ type Props = {
   searchParams: { [key: string]: string | string[] | undefined };
 };
 
-// @ts-ignore
 const MediaDetailPage = ({ params }: Props) => {
   const article = articles.find(item => item.id.toString() === params.id);
 
