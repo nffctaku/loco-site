@@ -15,14 +15,20 @@ const Footer = () => {
   return (
     <footer className="bg-gray-800 text-white">
       <div className="container mx-auto px-6 py-12">
-        <div className="md:flex md:justify-between md:items-center">
+        <div className="flex flex-col md:flex-row md:justify-between text-center md:text-left">
+          
+          {/* Logo and Tagline */}
           <div className="mb-8 md:mb-0">
             <Link href="/" className="text-2xl font-bold">
               Loco Inc.
             </Link>
             <p className="text-gray-400 mt-2">海外サッカーファンの想いを叶える</p>
           </div>
-          <div className="grid grid-cols-2 sm:grid-cols-3 gap-8">
+
+          {/* Links Grid */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-8">
+            
+            {/* Sitemap */}
             <div>
               <h2 className="font-bold mb-4">サイトマップ</h2>
               <ul className="space-y-2">
@@ -35,17 +41,19 @@ const Footer = () => {
                 ))}
               </ul>
             </div>
+
+            {/* SNS */}
             <div>
               <h2 className="font-bold mb-4">SNS</h2>
               <ul className="space-y-2">
                 <li>
-                  <a href="https://x.com/footballtop2024" target="_blank" rel="noopener noreferrer" className="flex items-center space-x-2 text-gray-400 hover:text-white transition-colors duration-200">
+                  <a href="https://x.com/footballtop2024" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center md:justify-start space-x-2 text-gray-400 hover:text-white transition-colors duration-200">
                     <FaXTwitter size={20} />
                     <span>Football Top</span>
                   </a>
                 </li>
                 <li>
-                  <a href="https://x.com/NFFCtaku" target="_blank" rel="noopener noreferrer" className="flex items-center space-x-2 text-gray-400 hover:text-white transition-colors duration-200">
+                  <a href="https://x.com/NFFCtaku" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center md:justify-start space-x-2 text-gray-400 hover:text-white transition-colors duration-200">
                     <FaXTwitter size={20} />
                     <span>代表</span>
                   </a>
@@ -54,10 +62,12 @@ const Footer = () => {
             </div>
           </div>
         </div>
+
+        {/* Bottom Bar */}
         <div className="mt-12 pt-8 border-t border-gray-700 text-sm text-gray-400">
           <div className="flex flex-col md:flex-row justify-between items-center text-center">
             <p className="mb-4 md:mb-0">&copy; {new Date().getFullYear()} Loco Inc. All Rights Reserved.</p>
-            <div className="flex flex-col md:flex-row md:space-x-6">
+            <div className="flex flex-col md:flex-row items-center md:space-x-6">
               <Link href="/privacy" className="hover:text-white transition-colors duration-200 mb-2 md:mb-0">
                 プライバシーポリシー
               </Link>

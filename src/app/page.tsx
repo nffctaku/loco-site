@@ -9,11 +9,17 @@ export default function Home() {
   return (
     <>
       {/* Hero Section */}
-      <section 
-        className="relative h-[60vh] text-white flex items-center justify-center bg-cover bg-center"
-        style={{ backgroundImage: "url('/FOOTBALLTOP (5).png')" }}
-      >
+      <section className="relative bg-white">
+        {/* Desktop background */}
+        <div 
+          className="hidden md:block h-[60vh] bg-cover bg-center"
+          style={{ backgroundImage: "url('/FOOTBALLTOP (5).png')" }}
+        ></div>
 
+        {/* Mobile Image */}
+        <div className="block md:hidden">
+          <img src="/FOOTBALLTOP (5).png" alt="" className="w-full h-auto" />
+        </div>
       </section>
 
       {/* Business Overview Section */}
