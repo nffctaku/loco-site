@@ -27,6 +27,12 @@ const articles = [
     },
 ];
 
+export async function generateStaticParams() {
+  return articles.map((article) => ({
+    id: article.id.toString(),
+  }));
+}
+
 const MediaDetailPage = ({ params }: { params: { id: string } }) => {
   const article = articles.find(item => item.id.toString() === params.id);
 
