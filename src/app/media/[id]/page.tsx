@@ -30,7 +30,7 @@ type Props = {
   searchParams: { [key: string]: string | string[] | undefined };
 };
 
-const MediaDetailPage = ({ params }: Props) => {
+const MediaDetailPage = async ({ params }: Props) => {
   const article = articles.find(item => item.id.toString() === params.id);
 
   if (!article) {
