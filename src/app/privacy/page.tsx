@@ -40,7 +40,7 @@ export default function PrivacyPolicyPage() {
             <p>本ポリシーに関するお問い合わせは、<Link href="/contact" className="text-blue-600 hover:underline">こちらのお問い合わせフォーム</Link>よりお願いいたします。</p>
           </section>
 
-          <p className="text-right mt-8">以上</p>
+          <p className="text-right mt-8">以上。</p>
         </div>
       </div>
     </div>
