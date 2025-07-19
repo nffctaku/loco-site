@@ -27,8 +27,10 @@ export default function Home() {
         <section id="business" className="py-20 bg-white">
           <div className="container mx-auto px-6 text-center">
             <h2 className="text-4xl font-bold mb-2 text-gray-800">事業内容</h2>
-            <p className="text-gray-600 mb-12">私たちは3つの柱で、ファンの理想を形にします。</p>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <p className="text-lg text-gray-600 mb-12">
+              私たちは3つの柱で、ファンの理想を形にします。
+            </p>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
               {/* Service 1: Kansenki App */}
               <div 
                 className="relative text-white p-8 rounded-lg shadow-lg overflow-hidden bg-cover bg-center h-64 flex flex-col justify-end"
@@ -62,6 +64,24 @@ export default function Home() {
                   <p>仲間と語り合い、熱狂を分かち合う。オンラインを超えた特別な体験をプロデュースします。</p>
                 </div>
               </div>
+            </div>
+            <div className="flex flex-col md:flex-row justify-center items-center gap-8">
+              <a
+                href="https://kansenki.footballtop.net/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-full md:w-1/3 bg-blue-600 text-white font-bold py-4 px-6 rounded-lg hover:bg-blue-700 transition-colors duration-300"
+              >
+                観戦記アプリはこちら
+              </a>
+              <a
+                href="https://note.com/football_top"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-full md:w-1/3 bg-green-500 text-white font-bold py-4 px-6 rounded-lg hover:bg-green-600 transition-colors duration-300"
+              >
+                ファンメディアはこちら
+              </a>
             </div>
           </div>
         </section>
