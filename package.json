@@ -9,7 +9,7 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "framer-motion": "^12.23.6",
+    "framer-motion": "^11.0.0",
     "geist": "^1.4.2",
     "next": "14.2.3",
     "react": "^18",
