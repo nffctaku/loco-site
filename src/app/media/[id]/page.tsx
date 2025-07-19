@@ -1,6 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
+import { type NextPage } from 'next';
 
 // Dummy data for media articles
 const articles = [
@@ -24,9 +25,7 @@ const articles = [
     },
 ];
 
-type PageProps = { params: { id: string }; searchParams?: { [key: string]: string | string[] | undefined }; };
-
-const MediaDetailPage = ({ params }: PageProps) => {
+const MediaDetailPage: NextPage<{ params: { id: string } }> = ({ params }) => {
   const article = articles.find(item => item.id.toString() === params.id);
 
   if (!article) {
