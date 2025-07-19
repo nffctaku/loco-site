@@ -1,5 +1,3 @@
-"use client";
-
 import React from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
@@ -33,7 +31,7 @@ export async function generateStaticParams() {
   }));
 }
 
-const MediaDetailPage = ({ params }: { params: { id: string } }) => {
+const MediaDetailPage = async ({ params }: { params: { id: string } }) => {
   const article = articles.find(item => item.id.toString() === params.id);
 
   if (!article) {
