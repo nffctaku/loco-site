@@ -28,13 +28,13 @@ export default function Home() {
           <div className="container mx-auto px-6 text-center">
             <h2 className="text-4xl font-bold mb-2 text-gray-800">事業内容</h2>
             <p className="text-lg text-gray-600 mb-12">
-              私たちは3つの柱で、ファンの理想を形にします。
+        
             </p>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
               {/* Service 1: Kansenki App */}
               <div 
                 className="relative text-white p-8 rounded-lg shadow-lg overflow-hidden bg-cover bg-center h-64 flex flex-col justify-end"
-                style={{ backgroundImage: "url('/business-app.png')" }}
+                style={{ backgroundImage: "url('/business-app2.png')" }}
               >
                 <div className="absolute inset-0 bg-black opacity-50"></div>
                 <div className="relative z-10">
