@@ -25,7 +25,13 @@ const articles = [
     },
 ];
 
-const MediaDetailPage: NextPage<{ params: { id: string } }> = ({ params }) => {
+type Props = {
+  params: { id: string };
+  searchParams: { [key: string]: string | string[] | undefined };
+};
+
+// @ts-ignore
+const MediaDetailPage = ({ params }: Props) => {
   const article = articles.find(item => item.id.toString() === params.id);
 
   if (!article) {
