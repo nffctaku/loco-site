@@ -27,12 +27,7 @@ const articles = [
     },
 ];
 
-type Props = {
-  params: { id: string };
-  searchParams: { [key: string]: string | string[] | undefined };
-};
-
-const MediaDetailPage = async ({ params }: Props) => {
+const MediaDetailPage = ({ params }: { params: { id: string } }) => {
   const article = articles.find(item => item.id.toString() === params.id);
 
   if (!article) {
