@@ -24,7 +24,9 @@ const articles = [
     },
 ];
 
-const MediaDetailPage = ({ params }: { params: { id: string } }) => {
+type PageProps = { params: { id: string }; searchParams?: { [key: string]: string | string[] | undefined }; };
+
+const MediaDetailPage = ({ params }: PageProps) => {
   const article = articles.find(item => item.id.toString() === params.id);
 
   if (!article) {
