@@ -10,7 +10,7 @@ const Header = () => {
         <nav>
           <ul className="flex space-x-4">
             <li><Link href="/business" className="hover:underline">事業内容</Link></li>
-            <li><Link href="/media" className="hover:underline">メディア</Link></li>
+            <li><Link href="/articles" className="hover:underline">メディア</Link></li>
             <li><Link href="/news" className="hover:underline">お知らせ</Link></li>
             <li><Link href="/company" className="hover:underline">会社情報</Link></li>
             <li><Link href="/recruit" className="hover:underline">採用情報</Link></li>

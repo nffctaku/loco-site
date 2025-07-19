@@ -37,7 +37,7 @@ const MediaDetailPage = async ({ params }: Props) => {
     return (
       <div className="container mx-auto px-6 py-12 text-center">
         <h1 className="text-2xl font-bold">記事が見つかりません</h1>
-        <Link href="/media" className="text-blue-600 hover:underline mt-4 inline-block">
+        <Link href="/articles" className="text-blue-600 hover:underline mt-4 inline-block">
           メディア一覧へ戻る
         </Link>
       </div>
@@ -59,7 +59,7 @@ const MediaDetailPage = async ({ params }: Props) => {
           </div>
         </article>
         <div className="mt-12 pt-8 border-t border-gray-200">
-          <Link href="/media" className="text-blue-600 hover:underline">
+          <Link href="/articles" className="text-blue-600 hover:underline">
             &larr; メディア一覧へ戻る
           </Link>
         </div>

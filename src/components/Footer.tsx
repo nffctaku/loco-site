@@ -5,7 +5,7 @@ import { FaXTwitter } from 'react-icons/fa6';
 const Footer = () => {
   const navLinks = [
     { href: '/business', label: '事業内容' },
-    { href: '/media', label: 'メディア' },
+    { href: '/articles', label: 'メディア' },
     { href: '/news', label: 'お知らせ' },
     { href: '/company', label: '会社情報' },
     { href: '/recruit', label: '採用情報' },
