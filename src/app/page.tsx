@@ -1,5 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { newsItems } from '../data/news';
 import AnimatedSection from '../components/AnimatedSection';
 import SectionTitle from '../components/SectionTitle';
@@ -46,21 +47,19 @@ export default function Home() {
             <SectionTitle en="Business" title="事業内容" />
 
             {/* EKTORY - Main Service */}
-            <div className="bg-navy text-white p-8 md:p-14 mb-8">
-              <p className="text-vermilion-bright font-bold tracking-[0.2em] text-sm mb-4">Every Kit Tells a Story.</p>
-              <div className="md:flex md:items-end md:justify-between gap-8">
-                <div>
-                  <h3 className="text-4xl md:text-6xl font-extrabold tracking-tight">EKTORY</h3>
-                  <p className="text-white/70 mt-2 text-lg">エクトリー</p>
-                  <p className="mt-6 text-white/85 leading-relaxed max-w-2xl">
-                    サッカーユニフォームを中心とした、コレクション管理・SNSサービス。
-                    一着のユニフォームに刻まれた記憶と物語を、記録し、つなげます。
-                  </p>
-                  <p className="mt-6 inline-block border border-vermilion-bright text-vermilion-bright font-bold text-sm px-4 py-1.5 tracking-widest">
-                    2027年公開予定
-                  </p>
-                </div>
-                <div className="mt-8 md:mt-0 flex flex-col gap-3 shrink-0">
+            <div className="bg-navy text-white p-8 md:p-14 mb-8 grid md:grid-cols-[1fr_300px] gap-10 items-center">
+              <div>
+                <p className="text-vermilion-bright font-bold tracking-[0.2em] text-sm mb-4">Every Kit Tells a Story.</p>
+                <h3 className="text-4xl md:text-6xl font-extrabold tracking-tight">EKTORY</h3>
+                <p className="text-white/70 mt-2 text-lg">エクトリー</p>
+                <p className="mt-6 text-white/85 leading-relaxed max-w-2xl">
+                  サッカーユニフォームを中心とした、コレクション管理・SNSサービス。
+                  一着のユニフォームに刻まれた記憶と物語を、記録し、つなげます。
+                </p>
+                <p className="mt-6 inline-block border border-vermilion-bright text-vermilion-bright font-bold text-sm px-4 py-1.5 tracking-widest">
+                  2027年公開予定
+                </p>
+                <div className="mt-8 flex flex-col sm:flex-row gap-3">
                   <Link href="/business#ektory" className="bg-white text-navy font-bold text-center py-3 px-8 hover:bg-vermilion hover:text-white transition-colors duration-200">
                     詳しく見る
                   </Link>
@@ -69,29 +68,42 @@ export default function Home() {
                   </Link>
                 </div>
               </div>
+              <div className="mx-auto w-full max-w-sm border border-white/20">
+                <Image src="/ektory-mock.svg" alt="EKTORYの画面イメージ（仮素材）" width={800} height={520} className="w-full h-auto" />
+              </div>
             </div>
 
             {/* FootChron + Media/Events */}
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-              <div className="border border-navy/15 p-8 md:p-10 flex flex-col">
-                <h3 className="text-2xl md:text-3xl font-extrabold text-navy tracking-tight">FootChron</h3>
-                <p className="text-navy/60 mt-1 text-sm font-bold tracking-widest">フットクロン</p>
-                <p className="mt-5 text-gray-700 leading-relaxed flex-grow">
-                  サッカーのチーム・選手の記録サービス。チームの歴史と選手の歩みを、記録として残します。
-                </p>
-                <Link href="/business#footchron" className="mt-6 text-vermilion-dark font-bold hover:underline">
-                  詳しく見る &rarr;
-                </Link>
+              <div className="border border-navy/15 overflow-hidden flex flex-col">
+                <div className="relative h-48 w-full border-b border-navy/15">
+                  <Image src="/footchron-mock.svg" alt="FootChronの画面イメージ（仮素材）" fill className="object-cover" />
+                </div>
+                <div className="p-8 md:p-10 flex flex-col flex-grow">
+                  <h3 className="text-2xl md:text-3xl font-extrabold text-navy tracking-tight">FootChron</h3>
+                  <p className="text-navy/60 mt-1 text-sm font-bold tracking-widest">フットクロン</p>
+                  <p className="mt-5 text-gray-700 leading-relaxed flex-grow">
+                    サッカーのチーム・選手の記録サービス。チームの歴史と選手の歩みを、記録として残します。
+                  </p>
+                  <Link href="/business#footchron" className="mt-6 text-vermilion-dark font-bold hover:underline">
+                    詳しく見る &rarr;
+                  </Link>
+                </div>
               </div>
-              <div className="border border-navy/15 p-8 md:p-10 flex flex-col">
-                <h3 className="text-2xl md:text-3xl font-extrabold text-navy tracking-tight">メディア・イベント</h3>
-                <p className="text-navy/60 mt-1 text-sm font-bold tracking-widest">Media &amp; Events</p>
-                <p className="mt-5 text-gray-700 leading-relaxed flex-grow">
-                  ファン視点のサッカーメディア運営と、リアルイベントの企画・運営。ファンの物語を届け、熱狂を分かち合う場をつくります。
-                </p>
-                <Link href="/business#media" className="mt-6 text-vermilion-dark font-bold hover:underline">
-                  詳しく見る &rarr;
-                </Link>
+              <div className="border border-navy/15 overflow-hidden flex flex-col">
+                <div className="relative h-48 w-full border-b border-navy/15">
+                  <Image src="/business-event.png" alt="ファンイベントの様子" fill className="object-cover" />
+                </div>
+                <div className="p-8 md:p-10 flex flex-col flex-grow">
+                  <h3 className="text-2xl md:text-3xl font-extrabold text-navy tracking-tight">メディア・イベント</h3>
+                  <p className="text-navy/60 mt-1 text-sm font-bold tracking-widest">Media &amp; Events</p>
+                  <p className="mt-5 text-gray-700 leading-relaxed flex-grow">
+                    ファン視点のサッカーメディア運営と、リアルイベントの企画・運営。ファンの物語を届け、熱狂を分かち合う場をつくります。
+                  </p>
+                  <Link href="/business#media" className="mt-6 text-vermilion-dark font-bold hover:underline">
+                    詳しく見る &rarr;
+                  </Link>
+                </div>
               </div>
             </div>
           </div>

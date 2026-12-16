@@ -147,6 +147,18 @@ export default function CompanyPage() {
               </div>
             </div>
 
+            <div className="mb-12">
+              <div className="absolute w-4 h-4 bg-vermilion rounded-full -left-[9px] border-4 border-white"></div>
+              <p className="text-2xl font-extrabold text-navy">2026年</p>
+
+              <div className="mt-4 ml-4 p-6 bg-white border border-navy/15">
+                <p className="font-bold text-lg mb-2 text-navy">4月</p>
+                <ul className="list-disc list-inside text-gray-700 space-y-1">
+                  <li>現地観戦記WEBアプリを株式会社スポカレへ譲渡</li>
+                </ul>
+              </div>
+            </div>
+
           </div>
         </section>
 
