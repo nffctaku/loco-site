@@ -58,7 +58,7 @@ export default function Home() {
             <SectionTitle en="Business" title="事業内容" />
 
             {/* EKTORY - Main Service */}
-            <div className="bg-navy text-white mb-8 overflow-hidden">
+            <div className="bg-gold text-navy mb-8 overflow-hidden">
               <div className="relative h-44 md:h-64 w-full">
                 <Image src="/ektory-collection-shelf.webp" alt="ユニフォームコレクションが並ぶ棚" fill className="object-cover object-center" />
               </div>
@@ -66,15 +66,15 @@ export default function Home() {
               <div>
                 <div className="flex flex-wrap items-start justify-between gap-6">
                   <div>
-                    <p className="text-vermilion-bright font-bold tracking-[0.2em] text-sm mb-3">Every Kit Tells a Story.</p>
+                    <p className="text-navy font-bold tracking-[0.2em] text-sm mb-3">Every Kit Tells a Story.</p>
                     <h3 className="text-4xl md:text-6xl font-extrabold tracking-tight">EKTORY</h3>
-                    <p className="text-white/70 mt-1 text-lg">エクトリー</p>
+                    <p className="text-navy/70 mt-1 text-lg">エクトリー</p>
                   </div>
-                  <p className="border border-vermilion-bright text-vermilion-bright font-bold text-sm px-4 py-1.5 tracking-widest shrink-0">
+                  <p className="border border-navy text-navy font-bold text-sm px-4 py-1.5 tracking-widest shrink-0">
                     2027年公開予定
                   </p>
                 </div>
-                <p className="mt-6 text-white/85 leading-relaxed max-w-2xl">
+                <p className="mt-6 text-navy/80 leading-relaxed max-w-2xl">
                   サッカーユニフォームを中心とした、コレクション管理・SNSサービス。
                   一着のユニフォームに刻まれた記憶と物語を、記録し、つなげます。
                 </p>
@@ -82,24 +82,24 @@ export default function Home() {
                   <Link href="/business#ektory" className="bg-white text-navy font-bold text-center py-3 px-8 hover:bg-vermilion hover:text-white transition-colors duration-200">
                     詳しく見る
                   </Link>
-                  <Link href="/contact" className="border border-white/40 text-white font-bold text-center py-3 px-8 hover:bg-white/10 transition-colors duration-200">
+                  <Link href="/contact" className="bg-navy text-white font-bold text-center py-3 px-8 hover:bg-navy-dark transition-colors duration-200">
                     パートナーに関するお問い合わせ
                   </Link>
                 </div>
               </div>
-              <div className="border-t md:border-t-0 md:border-l border-white/15 pt-8 md:pt-0 md:pl-10">
-                <div className="divide-y divide-white/15">
+              <div className="border-t md:border-t-0 md:border-l border-navy/20 pt-8 md:pt-0 md:pl-10">
+                <div className="divide-y divide-navy/20">
                   <div className="pb-5">
                     <p className="font-bold text-lg tracking-wide">記録する</p>
-                    <p className="mt-1.5 text-white/70 text-sm leading-relaxed">ユニフォームと、そこに刻まれた記憶・物語を残す</p>
+                    <p className="mt-1.5 text-navy/70 text-sm leading-relaxed">ユニフォームと、そこに刻まれた記憶・物語を残す</p>
                   </div>
                   <div className="py-5">
                     <p className="font-bold text-lg tracking-wide">つながる</p>
-                    <p className="mt-1.5 text-white/70 text-sm leading-relaxed">同じ想いを持つコレクター同士がつながる場</p>
+                    <p className="mt-1.5 text-navy/70 text-sm leading-relaxed">同じ想いを持つコレクター同士がつながる場</p>
                   </div>
                   <div className="pt-5">
                     <p className="font-bold text-lg tracking-wide">見つける</p>
-                    <p className="mt-1.5 text-white/70 text-sm leading-relaxed">歴代ユニフォームや、新しい一着との出会い</p>
+                    <p className="mt-1.5 text-navy/70 text-sm leading-relaxed">歴代ユニフォームや、新しい一着との出会い</p>
                   </div>
                 </div>
               </div>

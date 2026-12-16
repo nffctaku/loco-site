@@ -20,6 +20,9 @@
   --color-vermilion: #e14b32;
   --color-vermilion-dark: #bc3a24;
   --color-vermilion-bright: #ff6b4a;
+  /* EKTORYのイメージカラー（イエローゴールド系） */
+  --color-gold: #eab700;
+  --color-gold-dark: #c89a00;
 }
 
 body {
