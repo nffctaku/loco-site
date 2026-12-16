@@ -26,7 +26,7 @@ export default function MediaPage() {
       platform: 'TheWorld',
       title: 'こんなの泣くしかない……　N・フォレストが現地初観戦の日本人サポーターを異例の大歓迎、クラブソング大合唱のなかピッチサイドに招待(Yahoo掲載)',
       url: 'https://www.theworldmagazine.jp/20241206/01world/england/429186',
-      description: 'サッカー専門誌「TheWorld」によるインタビュー記事。',
+      description: 'サッカー専門誌「TheWorld」による記事。',
       imageUrl: '/media-the-world.png',
     },
     {

@@ -1,5 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
+import { FaXTwitter } from 'react-icons/fa6';
 
 const Footer = () => {
   const navLinks = [
@@ -9,6 +10,13 @@ const Footer = () => {
     { href: '/company', label: '会社情報' },
     { href: '/recruit', label: '採用情報' },
     { href: '/contact', label: 'お問い合わせ' },
+  ];
+
+  const snsLinks = [
+    { href: 'https://x.com/footballtop2024', label: 'Football Top' },
+    { href: 'https://x.com/footchron_hp', label: 'FootChron' },
+    { href: 'https://x.com/ektory_football', label: 'EKTORY' },
+    { href: 'https://x.com/NFFCtaku', label: '代表' },
   ];
 
   return (
@@ -24,7 +32,7 @@ const Footer = () => {
               サッカーの熱狂と記録を事業にする会社
             </p>
           </div>
-          <div className="grid grid-cols-2 gap-10">
+          <div className="grid grid-cols-2 sm:grid-cols-3 gap-10">
             <div>
               <h2 className="font-bold mb-5 text-sm tracking-widest text-white/50">SITEMAP</h2>
               <ul className="space-y-3">
@@ -33,6 +41,19 @@ const Footer = () => {
                     <Link href={link.href} className="text-white/80 hover:text-white transition-colors duration-200 text-sm">
                       {link.label}
                     </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div>
+              <h2 className="font-bold mb-5 text-sm tracking-widest text-white/50">SNS</h2>
+              <ul className="space-y-3">
+                {snsLinks.map((link) => (
+                  <li key={link.href}>
+                    <a href={link.href} target="_blank" rel="noopener noreferrer" className="inline-flex items-center space-x-2 text-white/80 hover:text-white transition-colors duration-200 text-sm">
+                      <FaXTwitter size={15} />
+                      <span>{link.label}</span>
+                    </a>
                   </li>
                 ))}
               </ul>

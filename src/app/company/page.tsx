@@ -159,6 +159,25 @@ export default function CompanyPage() {
               </div>
             </div>
 
+            <div className="mb-12">
+              <div className="absolute w-4 h-4 bg-vermilion rounded-full -left-[9px] border-4 border-white"></div>
+              <p className="text-2xl font-extrabold text-navy">2027年</p>
+
+              <div className="mt-4 ml-4 p-6 bg-white border border-navy/15">
+                <p className="font-bold text-lg mb-2 text-navy">1月</p>
+                <ul className="list-disc list-inside text-gray-700 space-y-1">
+                  <li>EKTORYに関するプレスリリースを発表予定</li>
+                </ul>
+              </div>
+
+              <div className="mt-6 ml-4 p-6 bg-white border border-navy/15">
+                <p className="font-bold text-lg mb-2 text-navy">4月〜6月</p>
+                <ul className="list-disc list-inside text-gray-700 space-y-1">
+                  <li>EKTORY公開予定</li>
+                </ul>
+              </div>
+            </div>
+
           </div>
         </section>
 
