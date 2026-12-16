@@ -13,7 +13,6 @@ const Footer = () => {
   ];
 
   const snsLinks = [
-    { href: 'https://x.com/footballtop2024', label: 'Football Top' },
     { href: 'https://x.com/footchron_hp', label: 'FootChron' },
     { href: 'https://x.com/ektory_football', label: 'EKTORY' },
     { href: 'https://x.com/NFFCtaku', label: '代表' },

@@ -145,6 +145,13 @@ export default function CompanyPage() {
                   <li>ポップアップイベント『みんなのサカシャツ展』を開催</li>
                 </ul>
               </div>
+
+              <div className="mt-6 ml-4 p-6 bg-white border border-navy/15">
+                <p className="font-bold text-lg mb-2 text-navy">12月</p>
+                <ul className="list-disc list-inside text-gray-700 space-y-1">
+                  <li>プレミアリーグ公式YouTubeにインタビュー出演</li>
+                </ul>
+              </div>
             </div>
 
             <div className="mb-12">
@@ -155,6 +162,13 @@ export default function CompanyPage() {
                 <p className="font-bold text-lg mb-2 text-navy">2月</p>
                 <ul className="list-disc list-inside text-gray-700 space-y-1">
                   <li>サッカー記録サービス「FootChron（フットクロン）」リリース</li>
+                </ul>
+              </div>
+
+              <div className="mt-6 ml-4 p-6 bg-white border border-navy/15">
+                <p className="font-bold text-lg mb-2 text-navy">3月</p>
+                <ul className="list-disc list-inside text-gray-700 space-y-1">
+                  <li>コマラジ（狛江市ラジオ）のFootball特集に出演</li>
                 </ul>
               </div>
 
