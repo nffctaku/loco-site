@@ -152,6 +152,13 @@ export default function CompanyPage() {
               <p className="text-2xl font-extrabold text-navy">2026年</p>
 
               <div className="mt-4 ml-4 p-6 bg-white border border-navy/15">
+                <p className="font-bold text-lg mb-2 text-navy">2月</p>
+                <ul className="list-disc list-inside text-gray-700 space-y-1">
+                  <li>サッカー記録サービス「FootChron（フットクロン）」リリース</li>
+                </ul>
+              </div>
+
+              <div className="mt-6 ml-4 p-6 bg-white border border-navy/15">
                 <p className="font-bold text-lg mb-2 text-navy">4月</p>
                 <ul className="list-disc list-inside text-gray-700 space-y-1">
                   <li>現地観戦記WEBアプリを株式会社スポカレへ譲渡</li>
