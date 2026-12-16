@@ -1,5 +1,23 @@
 export const newsItems = [
   {
+    id: 6,
+    date: '2026.04',
+    title: '現地観戦記WEBアプリを株式会社スポカレへ譲渡',
+    content: '2026年4月、現地観戦記WEBアプリの事業を株式会社スポカレへ譲渡しました。'
+  },
+  {
+    id: 7,
+    date: '2026.03.13',
+    title: 'コマラジ（狛江市ラジオ）に出演',
+    content: '2026年3月13日、コマラジのFootball特集に出演しました。ノッティンガム・フォレストのサプライズと、会社の紹介をお話ししました。'
+  },
+  {
+    id: 8,
+    date: '2025.12',
+    title: 'プレミアリーグ公式YouTubeにインタビュー出演',
+    content: 'プレミアリーグ公式YouTubeチャンネルにて、代表のインタビュー動画「Pubs Filled At 2am... The Hardcore Dedication Of Fans In Japan」が公開されました。'
+  },
+  {
     id: 1,
     date: '2025.07.18',
     title: '現地観戦記アプリがアップデートされました。',
