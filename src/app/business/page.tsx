@@ -31,31 +31,49 @@ export default function BusinessPage() {
 
         {/* EKTORY */}
         <section id="ektory" className="scroll-mt-24 mb-20">
-          <div className="bg-navy text-white px-8 py-10 md:px-14 md:py-12">
-            <div className="flex flex-wrap items-start justify-between gap-6">
-              <div>
-                <p className="text-vermilion-bright font-bold tracking-[0.2em] text-sm mb-3">Every Kit Tells a Story.</p>
-                <h2 className="text-4xl md:text-6xl font-extrabold tracking-tight">EKTORY</h2>
-                <p className="text-white/70 mt-1 text-lg">エクトリー</p>
+          <div className="bg-navy text-white px-8 py-10 md:px-14 md:py-12 grid md:grid-cols-[3fr_2fr] gap-10">
+            <div>
+              <div className="flex flex-wrap items-start justify-between gap-6">
+                <div>
+                  <p className="text-vermilion-bright font-bold tracking-[0.2em] text-sm mb-3">Every Kit Tells a Story.</p>
+                  <h2 className="text-4xl md:text-6xl font-extrabold tracking-tight">EKTORY</h2>
+                  <p className="text-white/70 mt-1 text-lg">エクトリー</p>
+                </div>
+                <p className="border border-vermilion-bright text-vermilion-bright font-bold text-sm px-4 py-1.5 tracking-widest shrink-0">
+                  2027年公開予定
+                </p>
               </div>
-              <p className="border border-vermilion-bright text-vermilion-bright font-bold text-sm px-4 py-1.5 tracking-widest shrink-0">
-                2027年公開予定
-              </p>
+              <div className="mt-8 border-t border-white/15 pt-6">
+                <p className="text-white/85 leading-relaxed">
+                  EKTORY（エクトリー）は、サッカーユニフォームを中心としたコレクション管理・SNSサービスです。
+                  ユニフォームには、クラブの歴史、選手の活躍、そしてファン自身の記憶が刻まれています。
+                  EKTORYは、その一着一着の物語を記録し、コレクター同士がつながる場をつくります。
+                </p>
+                <p className="mt-3 text-white/60 text-sm leading-relaxed">
+                  ※ サービス内容の詳細は、正式リリース時に公開いたします。
+                </p>
+              </div>
+              <div className="mt-8">
+                <Link href="/contact" className="inline-block bg-vermilion text-white font-bold text-center py-3 px-8 hover:bg-vermilion-dark transition-colors duration-200">
+                  パートナーに関するお問い合わせ
+                </Link>
+              </div>
             </div>
-            <div className="mt-8 border-t border-white/15 pt-6 max-w-3xl">
-              <p className="text-white/85 leading-relaxed">
-                EKTORY（エクトリー）は、サッカーユニフォームを中心としたコレクション管理・SNSサービスです。
-                ユニフォームには、クラブの歴史、選手の活躍、そしてファン自身の記憶が刻まれています。
-                EKTORYは、その一着一着の物語を記録し、コレクター同士がつながる場をつくります。
-              </p>
-              <p className="mt-3 text-white/60 text-sm leading-relaxed">
-                ※ サービス内容の詳細は、正式リリース時に公開いたします。
-              </p>
-            </div>
-            <div className="mt-8">
-              <Link href="/contact" className="inline-block bg-vermilion text-white font-bold text-center py-3 px-8 hover:bg-vermilion-dark transition-colors duration-200">
-                パートナーに関するお問い合わせ
-              </Link>
+            <div className="border-t md:border-t-0 md:border-l border-white/15 pt-8 md:pt-0 md:pl-10">
+              <div className="divide-y divide-white/15">
+                <div className="pb-5">
+                  <p className="font-bold text-lg tracking-wide">記録する</p>
+                  <p className="mt-1.5 text-white/70 text-sm leading-relaxed">ユニフォームと、そこに刻まれた記憶・物語を残す</p>
+                </div>
+                <div className="py-5">
+                  <p className="font-bold text-lg tracking-wide">つながる</p>
+                  <p className="mt-1.5 text-white/70 text-sm leading-relaxed">同じ想いを持つコレクター同士がつながる場</p>
+                </div>
+                <div className="pt-5">
+                  <p className="font-bold text-lg tracking-wide">見つける</p>
+                  <p className="mt-1.5 text-white/70 text-sm leading-relaxed">歴代ユニフォームや、新しい一着との出会い</p>
+                </div>
+              </div>
             </div>
           </div>
         </section>

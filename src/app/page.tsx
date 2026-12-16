@@ -47,28 +47,46 @@ export default function Home() {
             <SectionTitle en="Business" title="事業内容" />
 
             {/* EKTORY - Main Service */}
-            <div className="bg-navy text-white px-8 py-10 md:px-14 md:py-12 mb-8">
-              <div className="flex flex-wrap items-start justify-between gap-6">
-                <div>
-                  <p className="text-vermilion-bright font-bold tracking-[0.2em] text-sm mb-3">Every Kit Tells a Story.</p>
-                  <h3 className="text-4xl md:text-6xl font-extrabold tracking-tight">EKTORY</h3>
-                  <p className="text-white/70 mt-1 text-lg">エクトリー</p>
+            <div className="bg-navy text-white px-8 py-10 md:px-14 md:py-12 mb-8 grid md:grid-cols-[3fr_2fr] gap-10">
+              <div>
+                <div className="flex flex-wrap items-start justify-between gap-6">
+                  <div>
+                    <p className="text-vermilion-bright font-bold tracking-[0.2em] text-sm mb-3">Every Kit Tells a Story.</p>
+                    <h3 className="text-4xl md:text-6xl font-extrabold tracking-tight">EKTORY</h3>
+                    <p className="text-white/70 mt-1 text-lg">エクトリー</p>
+                  </div>
+                  <p className="border border-vermilion-bright text-vermilion-bright font-bold text-sm px-4 py-1.5 tracking-widest shrink-0">
+                    2027年公開予定
+                  </p>
                 </div>
-                <p className="border border-vermilion-bright text-vermilion-bright font-bold text-sm px-4 py-1.5 tracking-widest shrink-0">
-                  2027年公開予定
+                <p className="mt-6 text-white/85 leading-relaxed max-w-2xl">
+                  サッカーユニフォームを中心とした、コレクション管理・SNSサービス。
+                  一着のユニフォームに刻まれた記憶と物語を、記録し、つなげます。
                 </p>
+                <div className="mt-8 flex flex-col sm:flex-row gap-3">
+                  <Link href="/business#ektory" className="bg-white text-navy font-bold text-center py-3 px-8 hover:bg-vermilion hover:text-white transition-colors duration-200">
+                    詳しく見る
+                  </Link>
+                  <Link href="/contact" className="border border-white/40 text-white font-bold text-center py-3 px-8 hover:bg-white/10 transition-colors duration-200">
+                    パートナーに関するお問い合わせ
+                  </Link>
+                </div>
               </div>
-              <p className="mt-6 text-white/85 leading-relaxed max-w-2xl">
-                サッカーユニフォームを中心とした、コレクション管理・SNSサービス。
-                一着のユニフォームに刻まれた記憶と物語を、記録し、つなげます。
-              </p>
-              <div className="mt-8 flex flex-col sm:flex-row gap-3">
-                <Link href="/business#ektory" className="bg-white text-navy font-bold text-center py-3 px-8 hover:bg-vermilion hover:text-white transition-colors duration-200">
-                  詳しく見る
-                </Link>
-                <Link href="/contact" className="border border-white/40 text-white font-bold text-center py-3 px-8 hover:bg-white/10 transition-colors duration-200">
-                  パートナーに関するお問い合わせ
-                </Link>
+              <div className="border-t md:border-t-0 md:border-l border-white/15 pt-8 md:pt-0 md:pl-10">
+                <div className="divide-y divide-white/15">
+                  <div className="pb-5">
+                    <p className="font-bold text-lg tracking-wide">記録する</p>
+                    <p className="mt-1.5 text-white/70 text-sm leading-relaxed">ユニフォームと、そこに刻まれた記憶・物語を残す</p>
+                  </div>
+                  <div className="py-5">
+                    <p className="font-bold text-lg tracking-wide">つながる</p>
+                    <p className="mt-1.5 text-white/70 text-sm leading-relaxed">同じ想いを持つコレクター同士がつながる場</p>
+                  </div>
+                  <div className="pt-5">
+                    <p className="font-bold text-lg tracking-wide">見つける</p>
+                    <p className="mt-1.5 text-white/70 text-sm leading-relaxed">歴代ユニフォームや、新しい一着との出会い</p>
+                  </div>
+                </div>
               </div>
             </div>
 
