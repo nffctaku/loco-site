@@ -14,31 +14,42 @@ export default function Home() {
     <>
       {/* Hero Section */}
       <section className="bg-white border-b border-navy/10">
-        <div className="container mx-auto px-6 py-20 md:py-28">
-          <p className="text-vermilion-dark font-bold tracking-[0.2em] text-sm mb-6">株式会社Loco</p>
-          <h1 className="text-4xl md:text-6xl lg:text-7xl font-extrabold text-navy leading-tight tracking-tight">
-            Football Lifeを、<br />記録する。
-          </h1>
-          <p className="mt-8 text-lg md:text-xl text-gray-700 leading-relaxed max-w-2xl">
-            株式会社Locoは、サッカーの熱狂と記録を事業にする会社です。
-            ファンの熱狂も、選手とチームの歩みも、未来へ残す仕組みをつくります。
-          </p>
-          <div className="mt-10 flex flex-wrap gap-4">
-            <Link href="/business" className="bg-navy text-white font-bold py-3 px-8 hover:bg-vermilion transition-colors duration-200">
-              事業内容を見る
-            </Link>
-            <Link href="/contact" className="border-2 border-navy text-navy font-bold py-3 px-8 hover:bg-navy hover:text-white transition-colors duration-200">
-              お問い合わせ
-            </Link>
+        <div className="container mx-auto px-6 py-16 md:py-24 grid md:grid-cols-2 gap-12 md:gap-16 items-center">
+          <div>
+            <p className="text-vermilion-dark font-bold tracking-[0.2em] text-xs mb-6">LOCO INC. — FOOTBALL, RECORDED.</p>
+            <h1 className="text-4xl md:text-6xl font-extrabold text-navy leading-tight tracking-tight">
+              Football Lifeを、<br /><span className="text-vermilion">記録する。</span>
+            </h1>
+            <p className="mt-8 text-gray-700 leading-relaxed">
+              あの夜の震えも、初めて袖を通した1枚も、消えてしまう前に。
+              株式会社Locoは、サッカーの熱狂と記録を事業にする会社です。
+              ユニフォームとその物語を残す「EKTORY」、チームと選手の歩みを残す「FootChron」を軸に、
+              ファンとプレイヤーの人生に寄り添うサービスを提供しています。
+            </p>
+            <div className="mt-10 flex flex-wrap gap-4">
+              <Link href="/business" className="bg-vermilion text-white font-bold py-3 px-8 hover:bg-vermilion-dark transition-colors duration-200">
+                事業紹介
+              </Link>
+              <Link href="/contact" className="border-2 border-navy text-navy font-bold py-3 px-8 hover:bg-navy hover:text-white transition-colors duration-200">
+                パートナーに関するお問い合わせ
+              </Link>
+            </div>
+          </div>
+          <div>
+            <div className="relative aspect-[16/10] w-full overflow-hidden">
+              <Image src="/ektory-uniforms-hanging.webp" alt="ハンガーに並んだ様々なデザインのサッカーユニフォーム" fill className="object-cover" />
+            </div>
+            <div className="relative z-10 -mt-14 mx-4 md:mx-6 bg-white border border-navy/15 p-5 md:p-6">
+              <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1">
+                <p className="text-2xl font-extrabold text-navy tracking-tight">EKTORY</p>
+                <p className="text-vermilion-dark text-xs font-bold tracking-widest">2027年公開予定</p>
+              </div>
+              <p className="mt-1.5 text-vermilion-dark text-xs font-bold tracking-[0.15em]">Every Kit Tells a Story.</p>
+              <p className="mt-2 text-sm text-gray-700">ユニフォームコレクション管理・SNSサービス。</p>
+            </div>
           </div>
         </div>
       </section>
-      <div
-        className="h-[35vh] md:h-[50vh] bg-cover bg-center border-b border-navy/10"
-        style={{ backgroundImage: "url('/hero-background.jpg')" }}
-        role="img"
-        aria-label="スタジアムの風景"
-      />
 
       {/* Business Section */}
       <AnimatedSection>
@@ -49,7 +60,7 @@ export default function Home() {
             {/* EKTORY - Main Service */}
             <div className="bg-navy text-white mb-8 overflow-hidden">
               <div className="relative h-44 md:h-64 w-full">
-                <Image src="/business-event.png" alt="ユニフォーム展示イベント『みんなのサカシャツ展』の様子" fill className="object-cover object-center" />
+                <Image src="/ektory-collection-shelf.webp" alt="ユニフォームコレクションが並ぶ棚" fill className="object-cover object-center" />
               </div>
               <div className="px-8 py-10 md:px-14 md:py-12 grid md:grid-cols-[3fr_2fr] gap-10">
               <div>
@@ -99,6 +110,9 @@ export default function Home() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               <div className="border border-navy/15 overflow-hidden flex flex-col">
                 <div className="h-1.5 w-full bg-vermilion" />
+                <div className="relative h-48 w-full border-b border-navy/15">
+                  <Image src="/footchron-lp.png" alt="FootChron公式サイトの画面" fill className="object-cover object-top" />
+                </div>
                 <div className="p-8 md:p-10 flex flex-col flex-grow">
                   <h3 className="text-2xl md:text-3xl font-extrabold text-navy tracking-tight">FootChron</h3>
                   <p className="text-navy/60 mt-1 text-sm font-bold tracking-widest">フットクロン</p>

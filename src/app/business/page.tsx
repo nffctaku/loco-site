@@ -32,8 +32,8 @@ export default function BusinessPage() {
         {/* EKTORY */}
         <section id="ektory" className="scroll-mt-24 mb-20">
           <div className="bg-navy text-white overflow-hidden">
-            <div className="relative h-44 md:h-64 w-full">
-              <Image src="/business-event.png" alt="ユニフォーム展示イベント『みんなのサカシャツ展』の様子" fill className="object-cover object-center" />
+            <div className="relative h-48 md:h-80 w-full">
+              <Image src="/ektory-uniforms-hanging.webp" alt="ハンガーに並んだ様々なデザインのサッカーユニフォーム" fill className="object-cover object-center" />
             </div>
             <div className="px-8 py-10 md:px-14 md:py-12 grid md:grid-cols-[3fr_2fr] gap-10">
             <div>
@@ -85,19 +85,27 @@ export default function BusinessPage() {
 
         {/* FootChron */}
         <section id="footchron" className="scroll-mt-24 mb-20">
-          <div className="border border-navy/15 px-8 py-10 md:px-14 md:py-12">
-            <div className="flex flex-wrap items-baseline gap-x-6 gap-y-2">
-              <h2 className="text-3xl md:text-4xl font-extrabold text-navy tracking-tight">FootChron</h2>
-              <p className="text-vermilion-dark font-bold tracking-[0.2em] text-sm uppercase">Team &amp; Player Records</p>
+          <div className="border border-navy/15 px-8 py-10 md:px-14 md:py-12 grid md:grid-cols-[3fr_2fr] gap-10 items-center">
+            <div>
+              <div className="flex flex-wrap items-baseline gap-x-6 gap-y-2">
+                <h2 className="text-3xl md:text-4xl font-extrabold text-navy tracking-tight">FootChron</h2>
+                <p className="text-vermilion-dark font-bold tracking-[0.2em] text-sm uppercase">Team &amp; Player Records</p>
+              </div>
+              <div className="mt-5">
+                <p className="text-navy/60 text-sm font-bold tracking-widest mb-4">フットクロン</p>
+                <p className="text-gray-700 leading-relaxed">
+                  FootChron（フットクロン）は、サッカーのチーム・選手の記録サービスです。
+                  試合の記録、選手の歩み、チームの歴史。日々積み重なっていく記録を整理し、
+                  未来へ引き継ぐための仕組みを提供します。
+                </p>
+                <a href="https://www.footchron.com/" target="_blank" rel="noopener noreferrer" className="mt-6 inline-block text-vermilion-dark font-bold hover:underline">
+                  FootChron公式サイトを見る &rarr;
+                </a>
+              </div>
             </div>
-            <div className="max-w-3xl mt-5">
-              <p className="text-navy/60 text-sm font-bold tracking-widest mb-4">フットクロン</p>
-              <p className="text-gray-700 leading-relaxed">
-                FootChron（フットクロン）は、サッカーのチーム・選手の記録サービスです。
-                試合の記録、選手の歩み、チームの歴史。日々積み重なっていく記録を整理し、
-                未来へ引き継ぐための仕組みを提供します。
-              </p>
-            </div>
+            <a href="https://www.footchron.com/" target="_blank" rel="noopener noreferrer" className="block border border-navy/15">
+              <Image src="/footchron-lp.png" alt="FootChron公式サイトの画面" width={1920} height={1080} className="w-full h-auto" />
+            </a>
           </div>
         </section>
 
@@ -107,7 +115,7 @@ export default function BusinessPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             <div className="border border-navy/15 overflow-hidden flex flex-col">
               <div className="relative h-64 w-full border-b border-navy/15">
-                <Image src="/business-media.png" alt="ファンメディア Football Top" fill className="object-cover" />
+                <Image src="/stadium-fans.webp" alt="スタジアムで応援するファン" fill className="object-cover" />
               </div>
               <div className="p-8 flex flex-col flex-grow">
                 <h3 className="text-2xl font-extrabold text-navy mb-3">ファンメディア「Football Top」</h3>
