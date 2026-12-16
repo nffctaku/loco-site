@@ -12,15 +12,21 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+@theme {
+  /* ブランドカラー: 白地 + ネイビー基調、朱色をアクセントに限定使用 */
+  --color-navy: #10244e;
+  --color-navy-dark: #0b1830;
+  --color-navy-light: #1e3a6e;
+  --color-vermilion: #e14b32;
+  --color-vermilion-dark: #bc3a24;
+  --color-vermilion-bright: #ff6b4a;
+  /* EKTORYのイメージカラー（イエローゴールド系） */
+  --color-gold: #eab700;
+  --color-gold-dark: #c89a00;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-geist-sans), "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", "Meiryo", sans-serif;
 }

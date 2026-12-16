@@ -1,110 +1,172 @@
-'use client';
-
 import React from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { newsItems } from '../data/news';
 import AnimatedSection from '../components/AnimatedSection';
+import SectionTitle from '../components/SectionTitle';
 
 export default function Home() {
+  const latestNews = [...newsItems]
+    .sort((a, b) => b.date.localeCompare(a.date))
+    .slice(0, 3);
+
   return (
     <>
       {/* Hero Section */}
-      <section className="relative bg-white">
-        {/* Desktop background */}
-        <div 
-          className="hidden md:block h-[60vh] bg-cover bg-center"
-          style={{ backgroundImage: "url('/FOOTBALLTOP (5).png')" }}
-        ></div>
-
-        {/* Mobile Image */}
-        <div className="block md:hidden">
-          <img src="/FOOTBALLTOP (5).png" alt="" className="w-full h-auto" />
+      <section className="bg-white border-b border-navy/10">
+        <div className="container mx-auto px-6 py-16 md:py-24 grid md:grid-cols-2 gap-12 md:gap-16 items-center">
+          <div>
+            <p className="text-vermilion-dark font-bold tracking-[0.2em] text-xs mb-6">LOCO INC. — FOOTBALL, RECORDED.</p>
+            <h1 className="text-4xl md:text-6xl font-extrabold text-navy leading-tight tracking-tight">
+              Football Lifeを、<br /><span className="text-vermilion">記録する。</span>
+            </h1>
+            <p className="mt-8 text-gray-700 leading-relaxed">
+              あの夜の震えも、初めて袖を通した1枚も、消えてしまう前に。
+              株式会社Locoは、サッカーの熱狂と記録を事業にする会社です。
+              ユニフォームとその物語を残す「EKTORY」、チームと選手の歩みを残す「FootChron」を軸に、
+              ファンとプレイヤーの人生に寄り添うサービスを提供しています。
+            </p>
+            <div className="mt-10 flex flex-wrap gap-4">
+              <Link href="/business" className="bg-vermilion text-white font-bold py-3 px-8 hover:bg-vermilion-dark transition-colors duration-200">
+                事業紹介
+              </Link>
+              <Link href="/contact" className="border-2 border-navy text-navy font-bold py-3 px-8 hover:bg-navy hover:text-white transition-colors duration-200">
+                パートナーに関するお問い合わせ
+              </Link>
+            </div>
+          </div>
+          <div>
+            <div className="relative aspect-[16/10] w-full overflow-hidden">
+              <Image src="/ektory-uniforms-hanging.webp" alt="ハンガーに並んだ様々なデザインのサッカーユニフォーム" fill className="object-cover" />
+            </div>
+            <div className="relative z-10 -mt-14 mx-4 md:mx-6 bg-white border border-navy/15 p-5 md:p-6">
+              <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1">
+                <p className="text-2xl font-extrabold text-navy tracking-tight">EKTORY</p>
+                <p className="text-vermilion-dark text-xs font-bold tracking-widest">2027年公開予定</p>
+              </div>
+              <p className="mt-1.5 text-vermilion-dark text-xs font-bold tracking-[0.15em]">Every Kit Tells a Story.</p>
+              <p className="mt-2 text-sm text-gray-700">ユニフォームコレクション管理・SNSサービス。</p>
+            </div>
+          </div>
         </div>
       </section>
 
-      {/* Business Overview Section */}
+      {/* Business Section */}
       <AnimatedSection>
-        <section id="business" className="py-20 bg-white">
-          <div className="container mx-auto px-6 text-center">
-            <h2 className="text-4xl font-bold mb-2 text-gray-800">事業内容</h2>
-            <p className="text-lg text-gray-600 mb-12">
-        
-            </p>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
-              {/* Service 1: Kansenki App */}
-              <div 
-                className="relative text-white p-8 rounded-lg shadow-lg overflow-hidden bg-cover bg-center h-64 flex flex-col justify-end"
-                style={{ backgroundImage: "url('/business-app2.png')" }}
-              >
-                <div className="absolute inset-0 bg-black opacity-50"></div>
-                <div className="relative z-10">
-                  <h3 className="text-2xl font-bold mb-2">現地観戦記アプリ</h3>
-                  <p>スタジアムでの熱狂や感動を、記録し、共有する。あなただけの観戦史をここに。</p>
+        <section className="py-20 md:py-28 bg-white">
+          <div className="container mx-auto px-6">
+            <SectionTitle en="Business" title="事業内容" />
+
+            {/* EKTORY - Main Service */}
+            <div className="bg-gold text-navy mb-8 overflow-hidden">
+              <div className="relative h-44 md:h-64 w-full">
+                <Image src="/ektory-collection-shelf.webp" alt="ユニフォームコレクションが並ぶ棚" fill className="object-cover object-center" />
+              </div>
+              <div className="px-8 py-10 md:px-14 md:py-12 grid md:grid-cols-[3fr_2fr] gap-10">
+              <div>
+                <div className="flex flex-wrap items-start justify-between gap-6">
+                  <div>
+                    <p className="text-navy font-bold tracking-[0.2em] text-sm mb-3">Every Kit Tells a Story.</p>
+                    <h3 className="text-4xl md:text-6xl font-extrabold tracking-tight">EKTORY</h3>
+                    <p className="text-navy/70 mt-1 text-lg">エクトリー</p>
+                  </div>
+                  <p className="border border-navy text-navy font-bold text-sm px-4 py-1.5 tracking-widest shrink-0">
+                    2027年公開予定
+                  </p>
+                </div>
+                <p className="mt-6 text-navy/80 leading-relaxed max-w-2xl">
+                  サッカーユニフォームを中心とした、コレクション管理・SNSサービス。
+                  一着のユニフォームに刻まれた記憶と物語を、記録し、つなげます。
+                </p>
+                <div className="mt-8 flex flex-col sm:flex-row gap-3">
+                  <Link href="/business#ektory" className="bg-white text-navy font-bold text-center py-3 px-8 hover:bg-vermilion hover:text-white transition-colors duration-200">
+                    詳しく見る
+                  </Link>
+                  <Link href="/contact" className="bg-navy text-white font-bold text-center py-3 px-8 hover:bg-navy-dark transition-colors duration-200">
+                    パートナーに関するお問い合わせ
+                  </Link>
                 </div>
               </div>
-              {/* Service 2: Fan Media */}
-              <div 
-                className="relative text-white p-8 rounded-lg shadow-lg overflow-hidden bg-cover bg-center h-64 flex flex-col justify-end"
-                style={{ backgroundImage: "url('/business-media.png')" }}
-              >
-                <div className="absolute inset-0 bg-black opacity-50"></div>
-                <div className="relative z-10">
-                  <h3 className="text-2xl font-bold mb-2">ファンメディア</h3>
-                  <p>ファンの視点から生まれる、深く、熱い情報を。もっとサッカーが好きになる物語を届けます。</p>
+              <div className="border-t md:border-t-0 md:border-l border-navy/20 pt-8 md:pt-0 md:pl-10">
+                <div className="divide-y divide-navy/20">
+                  <div className="pb-5">
+                    <p className="font-bold text-lg tracking-wide">記録する</p>
+                    <p className="mt-1.5 text-navy/70 text-sm leading-relaxed">ユニフォームと、そこに刻まれた記憶・物語を残す</p>
+                  </div>
+                  <div className="py-5">
+                    <p className="font-bold text-lg tracking-wide">つながる</p>
+                    <p className="mt-1.5 text-navy/70 text-sm leading-relaxed">同じ想いを持つコレクター同士がつながる場</p>
+                  </div>
+                  <div className="pt-5">
+                    <p className="font-bold text-lg tracking-wide">見つける</p>
+                    <p className="mt-1.5 text-navy/70 text-sm leading-relaxed">歴代ユニフォームや、新しい一着との出会い</p>
+                  </div>
                 </div>
               </div>
-              {/* Service 3: Real Events */}
-              <div 
-                className="relative text-white p-8 rounded-lg shadow-lg overflow-hidden bg-cover bg-center h-64 flex flex-col justify-end"
-                style={{ backgroundImage: "url('/business-event.png')" }}
-              >
-                <div className="absolute inset-0 bg-black opacity-50"></div>
-                <div className="relative z-10">
-                  <h3 className="text-2xl font-bold mb-2">オフラインコミュニティ</h3>
-                  <p>仲間と語り合い、熱狂を分かち合う。オンラインを超えた特別な体験をプロデュースします。</p>
-                </div>
               </div>
             </div>
-            <div className="flex flex-col md:flex-row justify-center items-center gap-8">
-              <a
-                href="https://kansenki.footballtop.net/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-full md:w-1/3 bg-blue-600 text-white font-bold py-4 px-6 rounded-lg hover:bg-blue-700 transition-colors duration-300"
-              >
-                観戦記アプリはこちら
-              </a>
-              <a
-                href="https://note.com/football_top"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-full md:w-1/3 bg-green-500 text-white font-bold py-4 px-6 rounded-lg hover:bg-green-600 transition-colors duration-300"
-              >
-                ファンメディアはこちら
-              </a>
+
+            {/* FootChron + Media/Events */}
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+              <div className="border border-navy/15 overflow-hidden flex flex-col">
+                <div className="h-1.5 w-full bg-vermilion" />
+                <div className="relative h-48 w-full border-b border-navy/15">
+                  <Image src="/footchron-lp.png" alt="FootChron公式サイトの画面" fill className="object-cover object-top" />
+                </div>
+                <div className="p-8 md:p-10 flex flex-col flex-grow">
+                  <h3 className="text-2xl md:text-3xl font-extrabold text-navy tracking-tight">FootChron</h3>
+                  <p className="text-navy/60 mt-1 text-sm font-bold tracking-widest">フットクロン</p>
+                  <p className="mt-5 text-gray-700 leading-relaxed flex-grow">
+                    サッカーのチーム・選手の記録サービス。チームの歴史と選手の歩みを、記録として残します。
+                  </p>
+                  <Link href="/business#footchron" className="mt-6 text-vermilion-dark font-bold hover:underline">
+                    詳しく見る &rarr;
+                  </Link>
+                </div>
+              </div>
+              <div className="border border-navy/15 overflow-hidden flex flex-col">
+                <div className="relative h-48 w-full border-b border-navy/15">
+                  <Image src="/business-event.png" alt="ファンイベントの様子" fill className="object-cover" />
+                </div>
+                <div className="p-8 md:p-10 flex flex-col flex-grow">
+                  <h3 className="text-2xl md:text-3xl font-extrabold text-navy tracking-tight">メディア・イベント</h3>
+                  <p className="text-navy/60 mt-1 text-sm font-bold tracking-widest">Media &amp; Events</p>
+                  <p className="mt-5 text-gray-700 leading-relaxed flex-grow">
+                    ファン視点のサッカーメディア運営と、リアルイベントの企画・運営。ファンの物語を届け、熱狂を分かち合う場をつくります。
+                  </p>
+                  <Link href="/business#media" className="mt-6 text-vermilion-dark font-bold hover:underline">
+                    詳しく見る &rarr;
+                  </Link>
+                </div>
+              </div>
             </div>
           </div>
         </section>
       </AnimatedSection>
 
       {/* News Section */}
-      <AnimatedSection delay={0.2}>
-        <section id="news" className="py-20 bg-gray-50">
-          <div className="container mx-auto px-6 text-center">
-            <h2 className="text-4xl font-bold mb-2 text-gray-800">お知らせ</h2>
-            <p className="text-gray-600 mb-12">最新のニュースやプレスリリースをお届けします。</p>
-            <div className="space-y-4 max-w-3xl mx-auto text-left">
-              {newsItems.slice(0, 3).map(item => (
-                <div key={item.id} className="p-4 border-b border-gray-200">
-                  <p className="text-sm text-gray-500">{item.date}</p>
-                  <h3 className="text-xl font-semibold text-gray-800 hover:text-blue-600">
-                    <Link href={`/news/${item.id}`}>{item.title}</Link>
-                  </h3>
-                </div>
-              ))}
+      <AnimatedSection delay={0.15}>
+        <section className="py-20 md:py-28 bg-gray-50 border-y border-navy/10">
+          <div className="container mx-auto px-6">
+            <SectionTitle en="News" title="お知らせ" />
+            <div className="max-w-4xl border-t border-navy/15">
+              {latestNews.length > 0 ? (
+                latestNews.map(item => (
+                  <Link key={item.id} href={`/news/${item.id}`} className="block border-b border-navy/15 py-5 group">
+                    <div className="flex flex-col md:flex-row md:items-baseline gap-1 md:gap-8">
+                      <p className="text-sm text-gray-500 shrink-0 md:w-28">{item.date}</p>
+                      <h3 className="font-bold text-navy group-hover:text-vermilion-dark transition-colors duration-200">{item.title}</h3>
+                    </div>
+                  </Link>
+                ))
+              ) : (
+                <p className="border-b border-navy/15 py-10 text-center text-gray-500">
+                  現在、お知らせはありません。
+                </p>
+              )}
             </div>
-            <div className="mt-12">
-              <Link href="/news" className="bg-blue-600 text-white font-bold py-3 px-8 rounded-full hover:bg-blue-700 transition duration-300">
+            <div className="mt-10">
+              <Link href="/news" className="inline-block border-2 border-navy text-navy font-bold py-3 px-8 hover:bg-navy hover:text-white transition-colors duration-200">
                 お知らせ一覧へ
               </Link>
             </div>
@@ -112,35 +174,39 @@ export default function Home() {
         </section>
       </AnimatedSection>
 
-      {/* About Us Section */}
-      <AnimatedSection delay={0.3}>
-        <section id="about" className="py-20 bg-white">
-          <div className="container mx-auto px-6 text-center">
-            <h2 className="text-4xl font-bold mb-2 text-gray-800">私たちについて</h2>
-            <p className="text-gray-600 mb-8 max-w-2xl mx-auto">
-              株式会社Locoは、「海外サッカーファンの理想を叶える」をミッションに掲げ、
-              ファン一人ひとりの情熱が、より豊かで価値あるものになるようなサービスを創造しています。
-            </p>
-            <Link href="/company" className="bg-transparent border-2 border-blue-600 text-blue-600 font-bold py-3 px-8 rounded-full hover:bg-blue-600 hover:text-white transition duration-300">
-              会社情報を見る
-            </Link>
+      {/* About Section */}
+      <AnimatedSection delay={0.2}>
+        <section className="py-20 md:py-28 bg-white">
+          <div className="container mx-auto px-6">
+            <SectionTitle en="Company" title="私たちについて" />
+            <div className="max-w-3xl">
+              <p className="text-gray-700 leading-relaxed text-lg">
+                株式会社Locoは、「サッカーの熱狂と記録を事業にする」ことをコンセプトに、
+                ファン一人ひとりの体験と、選手・チームの歩みを記録として残すサービスを創造しています。
+              </p>
+              <Link href="/company" className="mt-8 inline-block border-2 border-navy text-navy font-bold py-3 px-8 hover:bg-navy hover:text-white transition-colors duration-200">
+                会社情報を見る
+              </Link>
+            </div>
           </div>
         </section>
       </AnimatedSection>
 
-      {/* Call to Action Section */}
-      <AnimatedSection delay={0.4}>
-        <section id="contact" className="py-20 bg-gray-800 text-white">
+      {/* Contact CTA Section */}
+      <AnimatedSection delay={0.25}>
+        <section className="py-20 md:py-28 bg-navy-dark text-white">
           <div className="container mx-auto px-6 text-center">
-            <h2 className="text-4xl font-bold mb-4">さあ、次の熱狂へ。</h2>
-            <p className="text-lg mb-8">
-              サービスに関するご相談や、私たちのミッションに共感いただける方の<br />ご応募を心よりお待ちしております。
+            <p className="text-vermilion-bright font-bold tracking-[0.2em] text-sm mb-4">Contact</p>
+            <h2 className="text-3xl md:text-5xl font-extrabold tracking-tight mb-6">お問い合わせ</h2>
+            <p className="text-white/75 mb-10 leading-relaxed">
+              パートナー・スポンサーに関するご相談、プレスに関するお問い合わせ、<br className="hidden md:block" />
+              採用に関するご連絡は、こちらからお願いいたします。
             </p>
-            <div className="flex justify-center items-center space-x-4">
-              <Link href="/contact" className="bg-blue-600 text-white font-bold py-3 px-8 rounded-full hover:bg-blue-700 transition duration-300">
-                お問い合わせ
+            <div className="flex flex-col sm:flex-row justify-center items-center gap-4">
+              <Link href="/contact" className="bg-vermilion text-white font-bold py-3 px-10 hover:bg-vermilion-dark transition-colors duration-200">
+                お問い合わせフォームへ
               </Link>
-              <Link href="/recruit" className="bg-transparent border-2 border-white text-white font-bold py-3 px-8 rounded-full hover:bg-white hover:text-gray-800 transition duration-300">
+              <Link href="/recruit" className="border-2 border-white/40 text-white font-bold py-3 px-10 hover:bg-white/10 transition-colors duration-200">
                 採用情報へ
               </Link>
             </div>

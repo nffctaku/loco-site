@@ -12,70 +12,65 @@ const Footer = () => {
     { href: '/contact', label: 'お問い合わせ' },
   ];
 
-  return (
-    <footer className="bg-gray-800 text-white">
-      <div className="container mx-auto px-6 py-12">
-        <div className="flex flex-col md:flex-row md:justify-between text-center md:text-left">
-          
-          {/* Logo and Tagline */}
-          <div className="mb-8 md:mb-0">
-            <Link href="/" className="text-2xl font-bold">
-              Loco Inc.
-            </Link>
-            <p className="text-gray-400 mt-2">海外サッカーファンの想いを叶える</p>
-          </div>
+  const snsLinks = [
+    { href: 'https://x.com/footchron_hp', label: 'FootChron' },
+    { href: 'https://x.com/ektory_football', label: 'EKTORY' },
+    { href: 'https://x.com/NFFCtaku', label: '代表' },
+  ];
 
-          {/* Links Grid */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-8">
-            
-            {/* Sitemap */}
+  return (
+    <footer className="bg-navy-dark text-white">
+      <div className="container mx-auto px-6 py-16">
+        <div className="md:flex md:justify-between">
+          <div className="mb-10 md:mb-0">
+            <Link href="/" className="text-2xl font-extrabold tracking-tight">
+              Loco<span className="text-vermilion-bright">.</span>
+            </Link>
+            <p className="text-white/60 mt-3 text-sm leading-relaxed">
+              株式会社Loco<br />
+              サッカーの熱狂と記録を事業にする会社
+            </p>
+          </div>
+          <div className="grid grid-cols-2 sm:grid-cols-3 gap-10">
             <div>
-              <h2 className="font-bold mb-4">サイトマップ</h2>
-              <ul className="space-y-2">
+              <h2 className="font-bold mb-5 text-sm tracking-widest text-white/50">SITEMAP</h2>
+              <ul className="space-y-3">
                 {navLinks.map((link) => (
                   <li key={link.href}>
-                    <Link href={link.href} className="hover:text-blue-400 transition-colors duration-200">
+                    <Link href={link.href} className="text-white/80 hover:text-white transition-colors duration-200 text-sm">
                       {link.label}
                     </Link>
                   </li>
                 ))}
               </ul>
             </div>
-
-            {/* SNS */}
             <div>
-              <h2 className="font-bold mb-4">SNS</h2>
-              <ul className="space-y-2">
+              <h2 className="font-bold mb-5 text-sm tracking-widest text-white/50">SNS</h2>
+              <ul className="space-y-3">
+                {snsLinks.map((link) => (
+                  <li key={link.href}>
+                    <a href={link.href} target="_blank" rel="noopener noreferrer" className="inline-flex items-center space-x-2 text-white/80 hover:text-white transition-colors duration-200 text-sm">
+                      <FaXTwitter size={15} />
+                      <span>{link.label}</span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div>
+              <h2 className="font-bold mb-5 text-sm tracking-widest text-white/50">LEGAL</h2>
+              <ul className="space-y-3">
                 <li>
-                  <a href="https://x.com/footballtop2024" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center md:justify-start space-x-2 text-gray-400 hover:text-white transition-colors duration-200">
-                    <FaXTwitter size={20} />
-                    <span>Football Top</span>
-                  </a>
-                </li>
-                <li>
-                  <a href="https://x.com/NFFCtaku" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center md:justify-start space-x-2 text-gray-400 hover:text-white transition-colors duration-200">
-                    <FaXTwitter size={20} />
-                    <span>代表</span>
-                  </a>
+                  <Link href="/privacy" className="text-white/80 hover:text-white transition-colors duration-200 text-sm">
+                    プライバシーポリシー
+                  </Link>
                 </li>
               </ul>
             </div>
           </div>
         </div>
-
-        {/* Bottom Bar */}
-        <div className="mt-12 pt-8 border-t border-gray-700 text-sm text-gray-400">
-          <div className="flex flex-col md:flex-row justify-between items-center text-center">
-            <p className="mb-4 md:mb-0">&copy; {new Date().getFullYear()} Loco Inc. All Rights Reserved.</p>
-            <div className="flex flex-col md:flex-row items-center md:space-x-6">
-              <Link href="/privacy" className="hover:text-white transition-colors duration-200 mb-2 md:mb-0">
-                プライバシーポリシー
-              </Link>
-              <a href="https://www.footballtop.net/terms" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors duration-200">
-                観戦記アプリ利用規約
-              </a>
-            </div>
-          </div>
+        <div className="mt-14 pt-8 border-t border-white/15 text-white/50 text-xs">
+          <p>&copy; {new Date().getFullYear()} Loco Inc. All Rights Reserved.</p>
         </div>
       </div>
     </footer>
