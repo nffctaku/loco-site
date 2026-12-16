@@ -47,7 +47,11 @@ export default function Home() {
             <SectionTitle en="Business" title="事業内容" />
 
             {/* EKTORY - Main Service */}
-            <div className="bg-navy text-white px-8 py-10 md:px-14 md:py-12 mb-8 grid md:grid-cols-[3fr_2fr] gap-10">
+            <div className="bg-navy text-white mb-8 overflow-hidden">
+              <div className="relative h-44 md:h-64 w-full">
+                <Image src="/business-event.png" alt="ユニフォーム展示イベント『みんなのサカシャツ展』の様子" fill className="object-cover object-center" />
+              </div>
+              <div className="px-8 py-10 md:px-14 md:py-12 grid md:grid-cols-[3fr_2fr] gap-10">
               <div>
                 <div className="flex flex-wrap items-start justify-between gap-6">
                   <div>
@@ -87,6 +91,7 @@ export default function Home() {
                     <p className="mt-1.5 text-white/70 text-sm leading-relaxed">歴代ユニフォームや、新しい一着との出会い</p>
                   </div>
                 </div>
+              </div>
               </div>
             </div>
 

@@ -31,7 +31,11 @@ export default function BusinessPage() {
 
         {/* EKTORY */}
         <section id="ektory" className="scroll-mt-24 mb-20">
-          <div className="bg-navy text-white px-8 py-10 md:px-14 md:py-12 grid md:grid-cols-[3fr_2fr] gap-10">
+          <div className="bg-navy text-white overflow-hidden">
+            <div className="relative h-44 md:h-64 w-full">
+              <Image src="/business-event.png" alt="ユニフォーム展示イベント『みんなのサカシャツ展』の様子" fill className="object-cover object-center" />
+            </div>
+            <div className="px-8 py-10 md:px-14 md:py-12 grid md:grid-cols-[3fr_2fr] gap-10">
             <div>
               <div className="flex flex-wrap items-start justify-between gap-6">
                 <div>
@@ -75,6 +79,7 @@ export default function BusinessPage() {
                 </div>
               </div>
             </div>
+            </div>
           </div>
         </section>
 
@@ -101,7 +106,7 @@ export default function BusinessPage() {
           <SectionTitle en="Media &amp; Events" title="メディア・イベント" />
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             <div className="border border-navy/15 overflow-hidden flex flex-col">
-              <div className="relative h-56 w-full border-b border-navy/15">
+              <div className="relative h-64 w-full border-b border-navy/15">
                 <Image src="/business-media.png" alt="ファンメディア Football Top" fill className="object-cover" />
               </div>
               <div className="p-8 flex flex-col flex-grow">
@@ -122,7 +127,7 @@ export default function BusinessPage() {
               </div>
             </div>
             <div className="border border-navy/15 overflow-hidden flex flex-col">
-              <div className="relative h-56 w-full border-b border-navy/15">
+              <div className="relative h-64 w-full border-b border-navy/15">
                 <Image src="/business-event.png" alt="ファンイベント" fill className="object-cover" />
               </div>
               <div className="p-8 flex flex-col flex-grow">
@@ -134,6 +139,25 @@ export default function BusinessPage() {
                 </p>
               </div>
             </div>
+          </div>
+
+          <div className="mt-10 border-t border-navy/15 pt-6">
+            <p className="text-sm font-bold text-navy tracking-widest mb-4">メディア掲載・出演実績</p>
+            <ul className="space-y-3 text-sm text-gray-700">
+              <li className="flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-6">
+                <span className="text-gray-500 shrink-0 sm:w-28">2025年12月</span>
+                <a href="https://youtu.be/XXsvrPWHaLU" target="_blank" rel="noopener noreferrer" className="text-navy font-bold hover:underline">
+                  プレミアリーグ公式YouTubeにインタビュー出演
+                </a>
+              </li>
+              <li className="flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-6">
+                <span className="text-gray-500 shrink-0 sm:w-28">2026年3月</span>
+                <span>コマラジ（狛江市ラジオ）のFootball特集に出演</span>
+              </li>
+            </ul>
+            <Link href="/articles" className="mt-5 inline-block text-vermilion-dark font-bold text-sm hover:underline">
+              実績一覧を見る &rarr;
+            </Link>
           </div>
         </section>
 
