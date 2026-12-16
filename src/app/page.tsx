@@ -47,38 +47,35 @@ export default function Home() {
             <SectionTitle en="Business" title="事業内容" />
 
             {/* EKTORY - Main Service */}
-            <div className="bg-navy text-white p-8 md:p-14 mb-8 grid md:grid-cols-[1fr_300px] gap-10 items-center">
-              <div>
-                <p className="text-vermilion-bright font-bold tracking-[0.2em] text-sm mb-4">Every Kit Tells a Story.</p>
-                <h3 className="text-4xl md:text-6xl font-extrabold tracking-tight">EKTORY</h3>
-                <p className="text-white/70 mt-2 text-lg">エクトリー</p>
-                <p className="mt-6 text-white/85 leading-relaxed max-w-2xl">
-                  サッカーユニフォームを中心とした、コレクション管理・SNSサービス。
-                  一着のユニフォームに刻まれた記憶と物語を、記録し、つなげます。
-                </p>
-                <p className="mt-6 inline-block border border-vermilion-bright text-vermilion-bright font-bold text-sm px-4 py-1.5 tracking-widest">
+            <div className="bg-navy text-white px-8 py-10 md:px-14 md:py-12 mb-8">
+              <div className="flex flex-wrap items-start justify-between gap-6">
+                <div>
+                  <p className="text-vermilion-bright font-bold tracking-[0.2em] text-sm mb-3">Every Kit Tells a Story.</p>
+                  <h3 className="text-4xl md:text-6xl font-extrabold tracking-tight">EKTORY</h3>
+                  <p className="text-white/70 mt-1 text-lg">エクトリー</p>
+                </div>
+                <p className="border border-vermilion-bright text-vermilion-bright font-bold text-sm px-4 py-1.5 tracking-widest shrink-0">
                   2027年公開予定
                 </p>
-                <div className="mt-8 flex flex-col sm:flex-row gap-3">
-                  <Link href="/business#ektory" className="bg-white text-navy font-bold text-center py-3 px-8 hover:bg-vermilion hover:text-white transition-colors duration-200">
-                    詳しく見る
-                  </Link>
-                  <Link href="/contact" className="border border-white/40 text-white font-bold text-center py-3 px-8 hover:bg-white/10 transition-colors duration-200">
-                    パートナーに関するお問い合わせ
-                  </Link>
-                </div>
               </div>
-              <div className="mx-auto w-full max-w-sm border border-white/20">
-                <Image src="/ektory-mock.svg" alt="EKTORYの画面イメージ（仮素材）" width={800} height={520} className="w-full h-auto" />
+              <p className="mt-6 text-white/85 leading-relaxed max-w-2xl">
+                サッカーユニフォームを中心とした、コレクション管理・SNSサービス。
+                一着のユニフォームに刻まれた記憶と物語を、記録し、つなげます。
+              </p>
+              <div className="mt-8 flex flex-col sm:flex-row gap-3">
+                <Link href="/business#ektory" className="bg-white text-navy font-bold text-center py-3 px-8 hover:bg-vermilion hover:text-white transition-colors duration-200">
+                  詳しく見る
+                </Link>
+                <Link href="/contact" className="border border-white/40 text-white font-bold text-center py-3 px-8 hover:bg-white/10 transition-colors duration-200">
+                  パートナーに関するお問い合わせ
+                </Link>
               </div>
             </div>
 
             {/* FootChron + Media/Events */}
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               <div className="border border-navy/15 overflow-hidden flex flex-col">
-                <div className="relative h-48 w-full border-b border-navy/15">
-                  <Image src="/footchron-mock.svg" alt="FootChronの画面イメージ（仮素材）" fill className="object-cover" />
-                </div>
+                <div className="h-1.5 w-full bg-vermilion" />
                 <div className="p-8 md:p-10 flex flex-col flex-grow">
                   <h3 className="text-2xl md:text-3xl font-extrabold text-navy tracking-tight">FootChron</h3>
                   <p className="text-navy/60 mt-1 text-sm font-bold tracking-widest">フットクロン</p>

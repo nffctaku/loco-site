@@ -31,52 +31,49 @@ export default function BusinessPage() {
 
         {/* EKTORY */}
         <section id="ektory" className="scroll-mt-24 mb-20">
-          <div className="bg-navy text-white p-8 md:p-14 grid md:grid-cols-[1fr_320px] gap-10 items-center">
-            <div>
-              <p className="text-vermilion-bright font-bold tracking-[0.2em] text-sm mb-4">Every Kit Tells a Story.</p>
-              <h2 className="text-4xl md:text-6xl font-extrabold tracking-tight">EKTORY</h2>
-              <p className="text-white/70 mt-2 text-lg">エクトリー</p>
-              <p className="mt-6 inline-block border border-vermilion-bright text-vermilion-bright font-bold text-sm px-4 py-1.5 tracking-widest">
+          <div className="bg-navy text-white px-8 py-10 md:px-14 md:py-12">
+            <div className="flex flex-wrap items-start justify-between gap-6">
+              <div>
+                <p className="text-vermilion-bright font-bold tracking-[0.2em] text-sm mb-3">Every Kit Tells a Story.</p>
+                <h2 className="text-4xl md:text-6xl font-extrabold tracking-tight">EKTORY</h2>
+                <p className="text-white/70 mt-1 text-lg">エクトリー</p>
+              </div>
+              <p className="border border-vermilion-bright text-vermilion-bright font-bold text-sm px-4 py-1.5 tracking-widest shrink-0">
                 2027年公開予定
               </p>
-              <div className="mt-8 border-t border-white/15 pt-8 max-w-3xl">
-                <p className="text-white/85 leading-relaxed">
-                  EKTORY（エクトリー）は、サッカーユニフォームを中心としたコレクション管理・SNSサービスです。
-                  ユニフォームには、クラブの歴史、選手の活躍、そしてファン自身の記憶が刻まれています。
-                  EKTORYは、その一着一着の物語を記録し、コレクター同士がつながる場をつくります。
-                </p>
-                <p className="mt-4 text-white/60 text-sm leading-relaxed">
-                  ※ サービス内容の詳細は、正式リリース時に公開いたします。
-                </p>
-              </div>
-              <div className="mt-10 flex flex-col sm:flex-row gap-4">
-                <Link href="/contact" className="bg-vermilion text-white font-bold text-center py-3 px-8 hover:bg-vermilion-dark transition-colors duration-200">
-                  パートナーに関するお問い合わせ
-                </Link>
-              </div>
             </div>
-            <div className="mx-auto w-full max-w-sm border border-white/20">
-              <Image src="/ektory-mock.svg" alt="EKTORYの画面イメージ（仮素材）" width={800} height={520} className="w-full h-auto" />
+            <div className="mt-8 border-t border-white/15 pt-6 max-w-3xl">
+              <p className="text-white/85 leading-relaxed">
+                EKTORY（エクトリー）は、サッカーユニフォームを中心としたコレクション管理・SNSサービスです。
+                ユニフォームには、クラブの歴史、選手の活躍、そしてファン自身の記憶が刻まれています。
+                EKTORYは、その一着一着の物語を記録し、コレクター同士がつながる場をつくります。
+              </p>
+              <p className="mt-3 text-white/60 text-sm leading-relaxed">
+                ※ サービス内容の詳細は、正式リリース時に公開いたします。
+              </p>
+            </div>
+            <div className="mt-8">
+              <Link href="/contact" className="inline-block bg-vermilion text-white font-bold text-center py-3 px-8 hover:bg-vermilion-dark transition-colors duration-200">
+                パートナーに関するお問い合わせ
+              </Link>
             </div>
           </div>
         </section>
 
         {/* FootChron */}
         <section id="footchron" className="scroll-mt-24 mb-20">
-          <div className="border border-navy/15 p-8 md:p-14 grid md:grid-cols-[1fr_320px] gap-10 items-center">
-            <div>
-              <SectionTitle en="Team &amp; Player Records" title="FootChron" />
-              <div className="max-w-3xl -mt-6">
-                <p className="text-navy/60 text-sm font-bold tracking-widest mb-5">フットクロン</p>
-                <p className="text-gray-700 leading-relaxed">
-                  FootChron（フットクロン）は、サッカーのチーム・選手の記録サービスです。
-                  試合の記録、選手の歩み、チームの歴史。日々積み重なっていく記録を整理し、
-                  未来へ引き継ぐための仕組みを提供します。
-                </p>
-              </div>
+          <div className="border border-navy/15 px-8 py-10 md:px-14 md:py-12">
+            <div className="flex flex-wrap items-baseline gap-x-6 gap-y-2">
+              <h2 className="text-3xl md:text-4xl font-extrabold text-navy tracking-tight">FootChron</h2>
+              <p className="text-vermilion-dark font-bold tracking-[0.2em] text-sm uppercase">Team &amp; Player Records</p>
             </div>
-            <div className="mx-auto w-full max-w-sm border border-navy/15">
-              <Image src="/footchron-mock.svg" alt="FootChronの画面イメージ（仮素材）" width={800} height={520} className="w-full h-auto" />
+            <div className="max-w-3xl mt-5">
+              <p className="text-navy/60 text-sm font-bold tracking-widest mb-4">フットクロン</p>
+              <p className="text-gray-700 leading-relaxed">
+                FootChron（フットクロン）は、サッカーのチーム・選手の記録サービスです。
+                試合の記録、選手の歩み、チームの歴史。日々積み重なっていく記録を整理し、
+                未来へ引き継ぐための仕組みを提供します。
+              </p>
             </div>
           </div>
         </section>
