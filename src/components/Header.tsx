@@ -4,6 +4,14 @@ import { useState } from 'react';
 import Link from 'next/link';
 import { FaBars, FaTimes } from 'react-icons/fa';
 
+const navLinks = [
+  { href: '/business', label: '事業内容' },
+  { href: '/articles', label: 'メディア' },
+  { href: '/news', label: 'お知らせ' },
+  { href: '/company', label: '会社情報' },
+  { href: '/recruit', label: '採用情報' },
+];
+
 const Header = () => {
   const [isOpen, setIsOpen] = useState(false);
 
@@ -16,21 +24,30 @@ const Header = () => {
   }
 
   return (
-    <header className="bg-gray-800 text-white p-4 sticky top-0 z-50">
-      <div className="container mx-auto flex justify-between items-center">
-        <Link href="/" className="text-xl font-bold" onClick={closeMenu}>
-          Loco Inc.
+    <header className="bg-white text-navy border-b border-navy/10 sticky top-0 z-50">
+      <div className="container mx-auto px-6 py-4 flex justify-between items-center">
+        <Link href="/" className="text-xl font-extrabold tracking-tight" onClick={closeMenu}>
+          Loco<span className="text-vermilion">.</span>
         </Link>
-        
+
         {/* Desktop Menu */}
         <nav className="hidden md:block">
-          <ul className="flex space-x-4">
-            <li><Link href="/business" className="hover:underline">事業内容</Link></li>
-            <li><Link href="/articles" className="hover:underline">メディア</Link></li>
-            <li><Link href="/news" className="hover:underline">お知らせ</Link></li>
-            <li><Link href="/company" className="hover:underline">会社情報</Link></li>
-            <li><Link href="/recruit" className="hover:underline">採用情報</Link></li>
-            <li><Link href="/contact" className="hover:underline">お問い合わせ</Link></li>
+          <ul className="flex items-center space-x-8 text-sm font-bold">
+            {navLinks.map((link) => (
+              <li key={link.href}>
+                <Link href={link.href} className="hover:text-vermilion-dark transition-colors duration-200">
+                  {link.label}
+                </Link>
+              </li>
+            ))}
+            <li>
+              <Link
+                href="/contact"
+                className="bg-navy text-white px-5 py-2.5 hover:bg-vermilion transition-colors duration-200"
+              >
+                お問い合わせ
+              </Link>
+            </li>
           </ul>
         </nav>
 
@@ -44,14 +61,20 @@ const Header = () => {
 
       {/* Mobile Menu */}
       {isOpen && (
-        <nav className="md:hidden absolute top-full left-0 w-full bg-gray-800">
-          <ul className="flex flex-col items-center space-y-4 py-4">
-            <li><Link href="/business" className="hover:underline" onClick={closeMenu}>事業内容</Link></li>
-            <li><Link href="/articles" className="hover:underline" onClick={closeMenu}>メディア</Link></li>
-            <li><Link href="/news" className="hover:underline" onClick={closeMenu}>お知らせ</Link></li>
-            <li><Link href="/company" className="hover:underline" onClick={closeMenu}>会社情報</Link></li>
-            <li><Link href="/recruit" className="hover:underline" onClick={closeMenu}>採用情報</Link></li>
-            <li><Link href="/contact" className="hover:underline" onClick={closeMenu}>お問い合わせ</Link></li>
+        <nav className="md:hidden absolute top-full left-0 w-full bg-white border-b border-navy/10 shadow-lg">
+          <ul className="flex flex-col px-6 py-4 divide-y divide-gray-100">
+            {navLinks.map((link) => (
+              <li key={link.href}>
+                <Link href={link.href} className="block py-4 font-bold hover:text-vermilion-dark transition-colors duration-200" onClick={closeMenu}>
+                  {link.label}
+                </Link>
+              </li>
+            ))}
+            <li>
+              <Link href="/contact" className="block py-4 font-bold text-vermilion-dark" onClick={closeMenu}>
+                お問い合わせ
+              </Link>
+            </li>
           </ul>
         </nav>
       )}
